@@ -1,0 +1,311 @@
+/* src/pages/InspectionsListPage.css */
+
+.inspections {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Карточки: белый фон, тонкая рамка, лёгкая тень */
+.inspections__filters-card,
+.inspections__table-card {
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e5e7eb;
+  padding: 16px 18px;
+}
+
+/* Шапка блока фильтров */
+.inspections__filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.inspections__title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.inspections__subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Блок с фильтрами/кнопками справа */
+.inspections__actions {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.inspections__field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: #374151;
+}
+
+/* Статистика по актам */
+.inspections__stats {
+  margin-top: 12px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.inspections__stat-card {
+  min-width: 160px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.inspections__stat-label {
+  font-size: 11px;
+  color: #6b7280;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.inspections__stat-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Таблица */
+.inspections__table-header {
+  margin-bottom: 6px;
+}
+
+.inspections__table-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+}
+
+/* Скролл по таблице */
+.inspections__table-wrapper {
+  overflow-x: auto;
+}
+
+/* Пустое состояние */
+.inspections__empty {
+  padding: 20px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+}
+/* src/pages/InspectionsListPage.css */
+
+/* ===== Layout ===== */
+.inspections {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== Cards ===== */
+.inspections__filters-card,
+.inspections__table-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  padding: 16px 18px;
+}
+
+/* ===== Filters header ===== */
+.inspections__filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+
+  border-bottom: 1px solid #eef2f7;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+}
+
+.inspections__title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.inspections__subtitle {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* ===== Actions (filters + buttons) ===== */
+.inspections__actions {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.inspections__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #334155;
+}
+
+.inspections__field > span {
+  font-size: 12px;
+  font-weight: 600;
+  color: #475569;
+}
+
+/* ✅ ВАЖНО: стилизуем input/select ТОЛЬКО внутри страницы */
+.inspections :where(.input, .select) {
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  padding: 0 12px;
+  background: #fff;
+  color: #0f172a;
+  outline: none;
+}
+
+.inspections :where(.input, .select):focus {
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.inspections :where(.input, .select):disabled {
+  background: #f8fafc;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* ===== Stats ===== */
+.inspections__stats {
+  margin-top: 12px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.inspections__stat-card {
+  min-width: 180px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #eef2f7;
+}
+
+.inspections__stat-label {
+  font-size: 11px;
+  color: #64748b;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.inspections__stat-value {
+  font-size: 20px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+/* ===== Table header ===== */
+.inspections__table-header {
+  margin-bottom: 8px;
+}
+
+.inspections__table-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* ===== Table wrapper ===== */
+.inspections__table-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid #eef2f7;
+}
+
+/* ✅ Складываем стили таблицы ТОЛЬКО внутри .inspections */
+.inspections .table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+  background: #fff;
+}
+
+.inspections .table thead th {
+  background: #f8fafc;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #eef2f7;
+  white-space: nowrap;
+}
+
+.inspections .table tbody td {
+  padding: 12px;
+  font-size: 13px;
+  color: #0f172a;
+  border-bottom: 1px solid #f1f5f9;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.inspections .table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* ===== Empty ===== */
+.inspections__empty {
+  padding: 20px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1100px) {
+  .inspections__filters-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .inspections__filters-card,
+  .inspections__table-card {
+    padding: 14px;
+  }
+
+  .inspections__title {
+    font-size: 18px;
+  }
+
+  .inspections__stat-card {
+    min-width: 100%;
+  }
+}

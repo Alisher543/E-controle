@@ -1,0 +1,155 @@
+/* Общий фон: нейтральный серый, без огромной синей шапки */
+.login {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f3f4f6;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+/* Карточка логина */
+.login__card {
+  width: 380px;
+  max-width: 100%;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 22px 24px 20px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.12);
+  border: 1px solid #e5e7eb;
+}
+
+/* Лого блока */
+.login__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.login__logo-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #0b5ed7;
+  background: radial-gradient(circle at 30% 30%, #ffffff 0, #e5f0ff 55%, #cbdcfb 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #0b5ed7;
+  font-size: 18px;
+}
+
+.login__logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.login__logo-title {
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  font-size: 15px;
+  color: #111827;
+}
+
+.login__logo-sub {
+  font-size: 11px;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+/* Заголовки */
+.login__title {
+  margin: 6px 0 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.login__subtitle {
+  margin: 4px 0 14px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Форма */
+.login__form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login__field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.login__field label {
+  color: #374151;
+}
+
+/* Обёртка для пароля с глазом */
+.login__password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.login__password-input {
+  padding-right: 40px; /* место под кнопку-глаз */
+}
+
+/* Кнопка-глаз */
+.login__password-toggle {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login__password-toggle:focus-visible {
+  outline: 2px solid #0b5ed7;
+  outline-offset: 2px;
+}
+
+.login__password-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* Ошибка */
+.login__error {
+  font-size: 12px;
+  color: #b91c1c;
+  background: #fef2f2;
+  border-radius: 6px;
+  padding: 6px 8px;
+  border: 1px solid #fecaca;
+}
+
+/* Кнопка входа */
+.login__button {
+  margin-top: 8px;
+  width: 100%;
+  justify-content: center;
+}
+
+/* Подсказка */
+.login__hint {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #6b7280;
+  text-align: center;
+}

@@ -1,0 +1,133 @@
+/* Базовые стили */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  /* Светлая гос-палитра */
+  --bg: #f3f4f6;
+  --bg-soft: #ffffff;
+  --bg-card: #ffffff;
+
+  --accent: #0b5ed7;
+  --accent-soft: #e0ecff;
+  --accent-strong: #0b5ed7;
+
+  --border-subtle: #e5e7eb;
+
+  --text-main: #111827;
+  --text-muted: #6b7280;
+
+  --danger: #b91c1c;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: var(--bg);
+  color: var(--text-main);
+}
+
+/* Уберём крайние отступы у корневого блока */
+#root {
+  min-height: 100vh;
+}
+
+/* Общие UI элементы */
+
+.btn {
+  border-radius: 999px;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.15s ease-in-out;
+  font-weight: 500;
+}
+
+/* Основная кнопка – простая синяя, без неоновой подсветки */
+.btn--primary {
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.15);
+}
+
+.btn--primary:hover {
+  background: var(--accent-strong);
+  box-shadow: 0 3px 6px rgba(15, 23, 42, 0.2);
+}
+
+/* Вторичная кнопка */
+.btn--ghost {
+  background: #ffffff;
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+}
+
+.btn--ghost:hover {
+  background: #f9fafb;
+}
+
+/* Общие поля */
+
+.input,
+.select {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  padding: 7px 12px;
+  font-size: 14px;
+  color: var(--text-main);
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.input:focus,
+.select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.3);
+}
+
+/* Таблица в светлой теме */
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+.table thead tr {
+  background: #f3f4f6;
+}
+
+.table th,
+.table td {
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.table th {
+  font-weight: 500;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background 0.1s ease-in-out;
+}
+
+.table tbody tr:hover {
+  background: #f9fafb;
+}

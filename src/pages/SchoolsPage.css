@@ -1,0 +1,112 @@
+.schools {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Светлые карточки вместо тёмного градиента */
+.schools__filters-card,
+.schools__table-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 16px 18px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e5e7eb;
+}
+
+/* Хедер фильтров */
+.schools__filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 8px;
+}
+
+.schools__filters-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.schools__filters-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Сетка фильтров */
+.schools__filters-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.schools__field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.schools__field label {
+  color: #374151;
+}
+
+.schools__field--checkbox {
+  justify-content: center;
+}
+
+.schools__checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #111827;
+}
+
+.schools__checkbox-label input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+}
+
+.schools__hint {
+  font-size: 11px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+/* Заголовок таблицы */
+.schools__table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+.schools__table-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.schools__table-subtitle {
+  margin: 3px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.schools__table-wrapper {
+  margin-top: 8px;
+}
+
+/* Пустое состояние */
+.schools__empty {
+  padding: 20px 4px;
+  text-align: center;
+  color: #6b7280;
+}

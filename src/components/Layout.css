@@ -1,0 +1,223 @@
+/* =========================
+   Общий каркас
+   ========================= */
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  min-height: 100vh;
+  background: #f3f4f6;
+  color: var(--text-main, #0f172a);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* =========================
+   ЛЕВАЯ КОЛОНКА / САЙДБАР
+   ========================= */
+
+.layout__sidebar {
+  background: #0f172a; /* тёмно-синий как на гос-порталах */
+  color: #e5e7eb;
+  border-right: 1px solid rgba(15, 23, 42, 0.7);
+  padding: 18px 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Логотип E-control */
+.layout__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.layout__logo-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #0ea5e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #0f172a;
+  font-size: 18px;
+}
+
+.layout__logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.layout__logo-title {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  font-size: 15px;
+}
+
+.layout__logo-sub {
+  font-size: 11px;
+  color: rgba(226, 232, 240, 0.7);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+/* Навигация */
+
+.layout__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.layout__nav-item {
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: rgba(226, 232, 240, 0.85);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.15s ease-in-out, color 0.15s ease-in-out;
+}
+
+.layout__nav-item:hover {
+  background: rgba(15, 23, 42, 0.9);
+  color: #ffffff;
+}
+
+.layout__nav-item--active {
+  background: #0ea5e9;
+  color: #0f172a;
+  font-weight: 500;
+}
+
+/* Нижняя плашка в сайдбаре */
+
+.layout__footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11px;
+  color: rgba(148, 163, 184, 0.9);
+}
+
+.layout__footer-label {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  padding: 2px 8px;
+  width: fit-content;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.layout__footer-text {
+  opacity: 0.8;
+}
+
+/* =========================
+   ПРАВАЯ ЧАСТЬ / ОСНОВНОЙ КОНТЕНТ
+   ========================= */
+
+.layout__main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f3f4f6;
+}
+
+/* Верхняя панель (заголовок + пользователь) */
+
+.layout__header {
+  padding: 16px 24px 10px;
+  border-bottom: 1px solid #d1d5db;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.layout__title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.layout__subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--text-muted, #6b7280);
+}
+
+/* Правая часть заголовка: год + пользователь */
+
+.layout__header-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.layout__badge {
+  border-radius: 999px;
+  padding: 4px 10px;
+  border: 1px solid #0ea5e9;
+  font-size: 11px;
+  color: #0369a1;
+  background: #e0f2fe;
+}
+
+/* Информация о пользователе */
+
+.layout__user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.layout__user-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.layout__user-role {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Основной контент страниц */
+
+.layout__content {
+  padding: 18px 24px 24px;
+  overflow-y: auto;
+}
+.layout__user-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.layout__logout-btn {
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  color: #374151;
+  cursor: pointer;
+}
+
+.layout__logout-btn:hover {
+  background: #e5e7eb;
+}
